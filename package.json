@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18"
+  },
+  "scripts": {
+  "tail": "npx @tailwindcss/cli -i ./gestao-de-lubrificantes/src/input.css -o ./dist/output.css --watch"
+}
+}

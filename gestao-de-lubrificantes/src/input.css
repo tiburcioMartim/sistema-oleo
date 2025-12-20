@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Suas customizações do Figma entram aqui */
+@theme {
+  --color-brand-green: #63c366;
+}
